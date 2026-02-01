@@ -18,7 +18,7 @@ namespace x360ce.App.Issues
 		}
 
 		// Use ignore case modifier.
-		string program1Rx = "(?i)(Visual C\\+\\+).*(2015|2017|2019).*(Redistributable).*(x86)";
+		string program1Rx = "(?i)(Visual C\\+\\+).*(2013|2015|2017|2019).*(Redistributable).*(x86)";
 		string program1 = "Microsoft Visual C++ 2015-2019 Redistributable (x86)";
 
 		public override void CheckTask()

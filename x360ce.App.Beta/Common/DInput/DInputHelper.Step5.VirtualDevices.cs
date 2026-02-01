@@ -5,6 +5,7 @@ using Nefarius.ViGEm.Client.Targets.Xbox360;
 using SharpDX.XInput;
 using System.Linq;
 using System.Windows.Forms;
+using System.Windows.Input;
 using x360ce.Engine;
 using x360ce.Engine.Data;
 
@@ -178,12 +179,12 @@ namespace x360ce.App.DInput
 						var isGuidePressed = n.Buttons.HasFlag(GamepadButtonFlags.Guide);
 						if (isGuidePressed && !IsGuideDown)
 						{
-							JocysCom.ClassLibrary.Processes.KeyboardHelper.SendDown(Keys.LWin, Keys.G);
+							JocysCom.ClassLibrary.Processes.KeyboardHelper.SendDown(ConvertKey(Keys.LWin), ConvertKey(Keys.G));
 							IsGuideDown = true;
 						}
 						if (!isGuidePressed && IsGuideDown)
 						{
-							JocysCom.ClassLibrary.Processes.KeyboardHelper.SendUp(Keys.LWin, Keys.G);
+							JocysCom.ClassLibrary.Processes.KeyboardHelper.SendUp(ConvertKey(Keys.LWin), ConvertKey(Keys.G));
 							IsGuideDown = false;
 						}
 					}
@@ -193,7 +194,15 @@ namespace x360ce.App.DInput
 			}
 		}
 
-		public static VirtualError CheckInstallVirtualDriver()
+		private static Key ConvertKey(Keys winFormsKey)
+        {
+            // Strip modifier flags if present
+            var keyCode = winFormsKey & Keys.KeyCode;
+
+            return KeyInterop.KeyFromVirtualKey((int)keyCode);
+        }
+
+        public static VirtualError CheckInstallVirtualDriver()
 		{
 			// If driver is installed already then return.
 			if (ViGEmClient.isVBusExists(false))
