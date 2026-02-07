@@ -663,7 +663,8 @@ namespace x360ce.App.Controls
 			AddMap(() => SettingName.DPad, DPadComboBox, MapCode.DPad);
 			AddMap(() => SettingName.DPadUp, DPadUpComboBox, MapCode.DPadUp);
 			AddMap(() => SettingName.DPadDown, DPadDownComboBox, MapCode.DPadDown);
-			AddMap(() => SettingName.DPadLeft, DPadLeftComboBox, MapCode.DPadLeft);
+            AddMap(() => SettingName.Button100, Button100ComboBox, MapCode.Button100);
+            AddMap(() => SettingName.DPadLeft, DPadLeftComboBox, MapCode.DPadLeft);
 			AddMap(() => SettingName.DPadRight, DPadRightComboBox, MapCode.DPadRight);
 			// Axis To Button
 			AddMap(() => SettingName.ButtonADeadZone, AxisToButtonADeadZonePanel.DeadZoneNumericUpDown);

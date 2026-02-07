@@ -55,7 +55,9 @@
 			this.DPadUpComboBox = new System.Windows.Forms.ComboBox();
 			this.DPadDownLabel = new System.Windows.Forms.Label();
 			this.DPadDownComboBox = new System.Windows.Forms.ComboBox();
-			this.DPadRightLabel = new System.Windows.Forms.Label();
+            this.Button100Label = new System.Windows.Forms.Label();
+            this.Button100ComboBox = new System.Windows.Forms.ComboBox();
+            this.DPadRightLabel = new System.Windows.Forms.Label();
 			this.DPadLeftComboBox = new System.Windows.Forms.ComboBox();
 			this.DPadLeftLabel = new System.Windows.Forms.Label();
 			this.DPadRightComboBox = new System.Windows.Forms.ComboBox();
@@ -553,7 +555,9 @@
 			this.GeneralCenterPanel.Controls.Add(this.DPadUpComboBox);
 			this.GeneralCenterPanel.Controls.Add(this.DPadDownLabel);
 			this.GeneralCenterPanel.Controls.Add(this.DPadDownComboBox);
-			this.GeneralCenterPanel.Controls.Add(this.DPadRightLabel);
+            this.GeneralCenterPanel.Controls.Add(this.Button100Label);
+            this.GeneralCenterPanel.Controls.Add(this.Button100ComboBox);
+            this.GeneralCenterPanel.Controls.Add(this.DPadRightLabel);
 			this.GeneralCenterPanel.Controls.Add(this.DPadLeftComboBox);
 			this.GeneralCenterPanel.Controls.Add(this.DPadLeftLabel);
 			this.GeneralCenterPanel.Controls.Add(this.DPadRightComboBox);
@@ -634,10 +638,29 @@
 			this.DPadDownComboBox.Name = "DPadDownComboBox";
 			this.DPadDownComboBox.Size = new System.Drawing.Size(96, 21);
 			this.DPadDownComboBox.TabIndex = 44;
-			// 
-			// DPadRightLabel
-			// 
-			this.DPadRightLabel.AutoSize = true;
+            // 
+            // Button100Label
+            // 
+            this.Button100Label.AutoSize = true;
+            this.Button100Label.Location = new System.Drawing.Point(168, 407);
+            this.Button100Label.Name = "Button100Label";
+            this.Button100Label.Size = new System.Drawing.Size(68, 13);
+            this.Button100Label.TabIndex = 0;
+            this.Button100Label.Text = "Button 100";
+            // 
+            // Button100ComboBox
+            // 
+            this.Button100ComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.Button100ComboBox.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.Button100ComboBox.FormattingEnabled = true;
+            this.Button100ComboBox.Location = new System.Drawing.Point(66, 404);
+            this.Button100ComboBox.Name = "Button100ComboBox";
+            this.Button100ComboBox.Size = new System.Drawing.Size(96, 21);
+            this.Button100ComboBox.TabIndex = 44;
+            // 
+            // DPadRightLabel
+            // 
+            this.DPadRightLabel.AutoSize = true;
 			this.DPadRightLabel.Location = new System.Drawing.Point(168, 380);
 			this.DPadRightLabel.Name = "DPadRightLabel";
 			this.DPadRightLabel.Size = new System.Drawing.Size(65, 13);
@@ -2543,7 +2566,8 @@
 		System.Windows.Forms.TabPage AdvancedTabPage;
 		System.Windows.Forms.TabPage GeneralTabPage;
 		System.Windows.Forms.ComboBox DPadDownComboBox;
-		System.Windows.Forms.ComboBox DPadRightComboBox;
+        System.Windows.Forms.ComboBox Button100ComboBox;
+        System.Windows.Forms.ComboBox DPadRightComboBox;
 		System.Windows.Forms.ComboBox DPadUpComboBox;
 		System.Windows.Forms.ComboBox DPadLeftComboBox;
 		System.Windows.Forms.ComboBox LeftThumbDownComboBox;
@@ -2590,7 +2614,8 @@
 		System.Windows.Forms.Label ButtonGuideLabel;
 		System.Windows.Forms.Label ButtonStartLabel;
 		System.Windows.Forms.Label DPadDownLabel;
-		System.Windows.Forms.Label DPadRightLabel;
+        System.Windows.Forms.Label Button100Label;
+        System.Windows.Forms.Label DPadRightLabel;
 		System.Windows.Forms.Label DPadLeftLabel;
 		System.Windows.Forms.Label DPadUpLabel;
 		System.Windows.Forms.Label DPadLabel;

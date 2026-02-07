@@ -224,7 +224,10 @@ namespace x360ce.Engine
 		[DefaultValue("DOWN"), Description("D-Pad down button.")]
 		static public string DPadDown { get { return "D-pad Down"; } }
 
-		[DefaultValue("LEFT"), Description("D-Pad left button.")]
+        [DefaultValue("DOWN"), Description("Button 100.")]
+        static public string Button100 { get { return "Button 100"; } }
+
+        [DefaultValue("LEFT"), Description("D-Pad left button.")]
 		static public string DPadLeft { get { return "D-pad Left"; } }
 
 		[DefaultValue("RIGHT"), Description("D-Pad right button.")]
